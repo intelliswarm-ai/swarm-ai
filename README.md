@@ -13,6 +13,8 @@
 
 **[www.intelliswarm.ai](https://www.intelliswarm.ai)** | [Documentation](#documentation) | [Quick Start](#quick-start) | [Migration Guide](docs/MIGRATION_GUIDE.md)
 
+Using a hosted agent or publishing one you already run? [Browse the IntelliSwarm marketplace](https://intelliswarm.ai/agents), [connect over MCP or list an A2A agent](https://intelliswarm.ai/developers), or [install the IntelliSwarm RFP Review plugin](https://github.com/intelliswarm-ai/intelliswarm-plugins).
+
 ## Architecture
 
 ```mermaid
